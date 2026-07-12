@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0B0F19] text-gray-100 font-sans antialiased selection:bg-blue-500/30 selection:text-blue-200;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0F19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #242F4D;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3B82F6;
+}
+
+/* Glassmorphism Styles */
+.glass-panel {
+  background: rgba(22, 29, 48, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(36, 47, 77, 0.6);
+}
+
+.glass-card {
+  background: rgba(22, 29, 48, 0.4);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(36, 47, 77, 0.4);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(59, 130, 246, 0.5);
+  box-shadow: 0 10px 30px -10px rgba(59, 130, 246, 0.15);
+  transform: translateY(-2px);
+}
+
+/* Custom gradients */
+.bg-gradient-brand {
+  background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.15) 0%, rgba(11, 15, 25, 1) 70%);
+}
+
+.bg-gradient-green-glow {
+  background: radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.1) 0%, rgba(11, 15, 25, 0) 60%);
+}
+
+/* Fade in class */
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
